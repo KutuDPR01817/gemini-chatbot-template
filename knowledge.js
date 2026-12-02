@@ -8,9 +8,9 @@ const KNOWLEDGE_BASE = [
     {
          {
         id: "doc-01",
-        title: "About This Chatbot Template",
-        keywords: ["template", "creator", "author", "ramadhirra", "architecture", "project", "who made"],
-        content: `Templat Chatbot Gemini ini dirancang dan dibuat oleh Ramadhirra Azzahra Putri, S.T. Templat ini disusun sebagai perangkat awal (starter kit) yang rapi, modular, dan berstandar industri, yang ditujukan bagi para pelajar untuk membangun serta menerapkan asisten AI kustom.`
+        title: "Tentang Chatbot latihan mengetik ini",
+        keywords: ["creator", "author", "ramadhirra", "architecture", "project", "who made"],
+        content: `Chatbot latihan mengetik ini dirancang dan dibuat oleh Syifa, Syaffana, Adinda, Velda & Hilal untuk membantu latihan mengetik.`
     },
     {
         id: "doc-02",
