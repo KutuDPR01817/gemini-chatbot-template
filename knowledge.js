@@ -9,7 +9,7 @@ const KNOWLEDGE_BASE = [
         id: "doc-01",
         title: "Tentang Chatbot latihan mengetik ini",
         keywords: ["pembuat", "pencipta", "dibuat", "membuat", "siapa", "kreator", "tim", "creator", "author", "who made", "syifa", "syaffana", "adinda", "velda", "hilal"],
-        content: `Chatbot latihan mengetik ini dirancang dan dibuat oleh Syifa, Syaffana, Adinda, Velda & Hilal untuk membantu latihan mengetik.`
+        content: `Chatbot latihan mengetik ini dirancang dan dibuat oleh Syaffana, Syifa, Adinda, Velda & Hilal untuk membantu latihan mengetik.`
     },
     {
         id: "doc-02",
