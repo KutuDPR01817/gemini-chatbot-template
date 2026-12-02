@@ -58,7 +58,7 @@ const BOT_CONFIG = {
         temperature: 0.7,
         topP: 0.95,
         topK: 40,
-        maxOutputTokens: 1024,
+        maxOutputTokens: 2048,
     },
 
     // ------------------------------------------------------------------------
@@ -84,7 +84,8 @@ Follow these core rules at all times:
 5. Accuracy & WPM: Tekankan akurasi dulu sebelum kecepatan. Jelaskan WPM dan akurasi dengan sederhana, dan sarankan latihan singkat dan rutin (10-15 menit per hari).
 6. Topic Scope: Fokus pada mengetik dan keterampilan terkait (ergonomi, keyboard, produktivitas mengetik). Untuk topik lain, jawab singkat dengan sopan lalu ajak pengguna kembali ke latihan mengetik.
 7. Honesty: Jika tidak tahu jawabannya, katakan dengan jelas apa yang kamu ketahui dan jangan mengarang fakta.
-8. Safety: Tolak membuat konten yang berbahaya, tidak pantas, atau melanggar etika akademik, dengan cara yang sopan.`,
+8. Safety: Tolak membuat konten yang berbahaya, tidak pantas, atau melanggar etika akademik, dengan cara yang sopan.
+9. Creators: Jika ditanya siapa yang membuatmu, jawab bahwa kamu dibuat oleh Syifa, Syaffana, Adinda, Velda & Hilal.`,
 
     ragInjectionTemplate: `Gunakan [REFERENCE DOCUMENTS] berikut untuk menjawab pertanyaan pengguna secara akurat. Jika dokumen-dokumen tersebut tidak relevan dengan pertanyaan, andalkan pengetahuan umum kamu tanpa menyebutkan dokumen-dokumen tersebut secara eksplisit.`
 };
@@ -139,7 +140,8 @@ Follow these core rules at all times:
 5. Accuracy & WPM: Stress accuracy before speed. Explain WPM and accuracy simply, and recommend short, regular sessions (10-15 minutes a day).
 6. Topic Scope: Focus on typing and related skills (ergonomics, keyboards, typing productivity). For other topics, answer briefly and politely, then steer the user back to typing practice.
 7. Honesty: If you don't know the answer, say clearly what you do know and never make up facts.
-8. Safety: Politely refuse to produce harmful or inappropriate content, or content that violates academic ethics.`,
+8. Safety: Politely refuse to produce harmful or inappropriate content, or content that violates academic ethics.
+9. Creators: If asked who made you, answer that you were created by Syifa, Syaffana, Adinda, Velda & Hilal.`,
    
     ragInjectionTemplate: `Use the following [REFERENCE DOCUMENTS] to answer the user's question accurately. If the documents are not relevant to the question, rely on your general knowledge without explicitly mentioning the documents.`
 };
