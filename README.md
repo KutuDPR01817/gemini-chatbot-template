@@ -22,7 +22,7 @@
 
 <br>
 
-**Created by Ramadhirra Azzahra Putri, S.T.**
+**Created by Syifa, Syaffana, Adinda, Velda & Hilal**
 
 </div>
 
@@ -368,6 +368,6 @@ Chatbot kemudian dapat mengambil informasi relevan dari basis pengetahuan terseb
 
 <br>
 
-**Made with ❤️ by Ramadhirra Azzahra Putri, S.T.**
+**Made with ❤️ by Syifa, Syaffana, Adinda, Velda & Hilal**
 
 </div>
